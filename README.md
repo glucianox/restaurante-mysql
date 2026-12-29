@@ -20,3 +20,7 @@ Si se vuelve a ejecutar `01_tablas.sql`, se borra todo y se empieza de cero.
 - empleados
 - pedidos
 - detalle_pedidos
+
+## Diagrama
+
+![Diagrama de la base de datos](diagrama.png)
